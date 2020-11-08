@@ -18,6 +18,6 @@
   * [Stored condition chains](ComplexScenerios#Stored-Condition-Chains)
 
 ## [Validation proxy](ValidationProxy) ##
-  * [Why should I use it](ValidationProxy#WhyUseIt)
-  * [How to use it](ValidationProxy#UseSample)
-  * [Magical WPF integration](ValidationProxy#BindingEx)
+  * [Why should I use it](ValidationProxy#why-should-i-use-it)
+  * [How to use it](ValidationProxy#how-to-use-it)
+  * [Magical WPF integration](ValidationProxy#magical-wpf-integration)
