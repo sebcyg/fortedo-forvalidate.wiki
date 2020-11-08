@@ -125,7 +125,7 @@ AddRule("ValidatedProperty").Test(Of BusinessObject)(Function(o) o.ValidatedProp
 Declarative syntax (property attribute - __is not supported for this condition__)
 
 ## Ensure ##
-Ensure (function(property) : boolean)
+`Ensure (function(property) : boolean)`
 
 When system needs to validate the property with this condition in invokes the specified `function` with its parameter set to a value of validated property. If function returns true, condition is treated as valid, otherwise it is not and an error message is added to validation result.
 
