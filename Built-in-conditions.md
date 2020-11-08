@@ -33,7 +33,8 @@ Declarative syntax (property attribute - ''feature in progress'')
 Public Property ValidatedProperty() As String
 ```
 
-## Length (min, max) ##
+## Length ##
+`Length (min, max)`
 Can be used only with string property and is valid if the length of this string is inclusive between `min` and `max` parameters.
 
 Verbose syntax (object constructor)
@@ -54,7 +55,8 @@ Declarative syntax (property attribute - ''feature in progress'')
 Public Property ValidatedStringProperty() As String
 ```
 
-## Matches (pattern) ##
+## Matches ##
+`Matches (pattern)`
 
 Can be used only with string property and is valid if this string matches provided regular expression `pattern`. Property text is validated by the standard [.NET Framework Regular Expressions library](http://msdn.microsoft.com/en-us/library/hs600312.aspx).
 
@@ -76,7 +78,8 @@ Declarative syntax (property attribute - ''feature in progress'')
 Public Property ValidatedStringProperty() As String
 ```
 
-## NotEqual (value) ##
+## NotEqual ##
+`NotEqual (value)`
 
 Is valid if validated property is not equal to provider `value`.
 
