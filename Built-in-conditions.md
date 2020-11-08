@@ -98,7 +98,8 @@ Declarative syntax (property attribute - ''feature in progress'')
 Public Property ValidatedProperty() As Int32
 ```
 
-## Test (function(object) : boolean) ##
+## Test ##
+`Test (function(object) : boolean)`
 
 When system needs to validate the property with this condition it invokes provider `function` with its parameter set to entire validated object. If function returns true, condition is treated as valid, otherwise it is not valid and standard error message is added to validation result.
 
@@ -120,7 +121,8 @@ AddRule("ValidatedProperty").Test(Of BusinessObject)(Function(o) o.ValidatedProp
 
 Declarative syntax (property attribute - __is not supported for this condition__)
 
-## Ensure (function(property) : boolean) ##
+## Ensure ##
+Ensure (function(property) : boolean)
 
 When system needs to validate the property with this condition in invokes the specified `function` with its parameter set to a value of validated property. If function returns true, condition is treated as valid, otherwise it is not and an error message is added to validation result.
 
