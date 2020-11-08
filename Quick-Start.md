@@ -2,7 +2,7 @@
 
 First step to get started with **Forvalidate** is to provide some data model classes we want to be validated. Below, there is a vary simple sample of such a class.
 
-```vba
+```vb
 Public Class Request
     Private _createDate As Date
     Public Property CreateDateR() As Date
@@ -46,7 +46,7 @@ End Class
 
 Next step is to precise are rules and conditions we want to be used to validate instances of the class. Here is where creating of the first validator happens. I think that the sample code below with comments included is self-descriptive enough. In [Developer's Guide](dev-guide) there are descriptions for all [BuiltinConditions built-in conditions].
 
-```vba
+```vb
 'This is the main namespace of thr Forvalidate framework
 Imports Fortedo.ForValidate
 'This is a namespace which allows developers to use fluent syntax when defining some validators
@@ -89,7 +89,7 @@ End Class
 
 When we have a data model class and a validator class prepared to be executed, we can use them, finally.
 
-```
+```vb
 Imports Fortedo.ForValidate
 Imports Fortedo.ForValidate.Extensions
 
