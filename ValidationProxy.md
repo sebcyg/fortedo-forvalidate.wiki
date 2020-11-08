@@ -1,7 +1,7 @@
 # Validation proxy #
 
 ## Why should I use it ##
-The validation proxy is currently the most flexible but manageable way to provide validation process in your application with Forvalidate. Although it is especially designed for the best integration with WPF (MVVM/MVP), you can use it in any .Net project with data model validation requirement.
+The validation proxy is currently the most flexible but manageable way to provide validation process in your application with **Forvalidate**. Although it is especially designed for the best integration with WPF (MVVM/MVP), you can use it in any .Net project with data model validation requirement.
 
  * The validation proxy maintains the process of validators instancing - prevents from multi-instancing of the same validator if it is not needed.
  * With proxy you can extend your data model object with some metadata - it is used by the library itself to intercept UI validation exceptions.
