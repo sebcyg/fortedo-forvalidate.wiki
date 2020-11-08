@@ -13,9 +13,9 @@
   * [Validation result](ValidationCustomisations#ValidationResult)
 
 ## [Complex scenarios](ComplexScenerios) ##
-  * [Nested validation](ComplexScenerios#NestedValidation)
-  * [Collection validation](ComplexScenerios#CollectionValidation) (*feature in progress*)
-  * [Stored condition chains](ComplexScenerios#StoredConditionChains)
+  * [Nested validation](ComplexScenerios#Nested-Validation)
+  * [Collection validation](ComplexScenerios#Collection-Validation) (*feature in progress*)
+  * [Stored condition chains](ComplexScenerios#Stored-Condition-Chains)
 
 ## [Validation proxy](ValidationProxy) ##
   * [Why should I use it](ValidationProxy#WhyUseIt)
