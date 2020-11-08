@@ -1,4 +1,4 @@
-## [Built-in conditions](builtiin-conditions) ##
+## [Built-in conditions](built-in-conditions) ##
   * [NotNull](built-in-conditions#NotNull)
   * [NotEmpty](built-in-conditions#NotEmpty) 
   * [Length](built-in-conditions#Length) 
