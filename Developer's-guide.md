@@ -1,11 +1,11 @@
-## [Built-in conditions](builtin-conditions) ##
-  * [NotNull](Builtin-conditions#NotNull)
-  * [NotEmpty](builtin-conditions#NotEmpty) 
-  * [Length](builtin-conditions#Length) 
-  * [Matches](builtin-conditions#Matches) 
-  * [NotEqual](builtin-conditions#NotEqual) 
-  * [Test](builtin-conditions#Test)
-  * [Ensure](builtin-conditions#Ensure)
+## [Built-in conditions](builtiin-conditions) ##
+  * [NotNull](built-in-conditions#NotNull)
+  * [NotEmpty](built-in-conditions#NotEmpty) 
+  * [Length](built-in-conditions#Length) 
+  * [Matches](built-in-conditions#Matches) 
+  * [NotEqual](built-in-conditions#NotEqual) 
+  * [Test](built-in-conditions#Test)
+  * [Ensure](built-in-conditions#Ensure)
 
 == [ValidationCustomisations Customisations] ==
   * [ValidationCustomisations#CustomMessages Custom messages]
