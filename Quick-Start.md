@@ -44,7 +44,7 @@ End Class
 
 ## What are our conditions? ##
 
-Next step is to precise are rules and conditions we want to be used to validate instances of the class. Here is where creating of the first validator happens. I think that the sample code below with comments included is self-descriptive enough. In [Developer's Guide](dev-guide) there are descriptions for all [BuiltinConditions built-in conditions].
+Next step is to precise are rules and conditions we want to be used to validate instances of the class. Here is where creating of the first validator happens. I think that the sample code below with comments included is self-descriptive enough. In [Developer's Guide](dev-guide) there are descriptions for all [built-in conditions](Built-in-conditions).
 
 ```vb
 'This is the main namespace of thr Forvalidate framework
