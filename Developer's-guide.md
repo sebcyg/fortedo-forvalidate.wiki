@@ -1,13 +1,13 @@
 # Developer's Guide (r.1) #
 
 ## [Built-in conditions](builtin-conditions) ##
-  * [BuiltinConditions#NotNull NotNull]
-  * [BuiltinConditions#NotEmpty NotEmpty]
-  * [BuiltinConditions#Length Length]
-  * [BuiltinConditions#Matches Matches]
-  * [BuiltinConditions#NotEqual NotEqual]
-  * [BuiltinConditions#Test Test]
-  * [BuiltinConditions#TestProp Ensure]
+  * [NotNull](builtin-conditions#NotNull)
+  * [NotEmpty](builtin-conditions#NotEmpty) 
+  * [Length](builtin-conditions#Length) 
+  * [Matches](builtin-conditions#Matches) 
+  * [NotEqual](builtin-conditions#NotEqual) 
+  * [Test](builtin-conditions#Test)
+  * [Ensure](builtin-conditions#Ensure)
 
 == [ValidationCustomisations Customisations] ==
   * [ValidationCustomisations#CustomMessages Custom messages]
