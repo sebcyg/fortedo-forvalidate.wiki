@@ -7,17 +7,17 @@
   * [Test](built-in-conditions#Test)
   * [Ensure](built-in-conditions#Ensure)
 
-== [ValidationCustomisations Customisations] ==
-  * [ValidationCustomisations#CustomMessages Custom messages]
-  * [ValidationCustomisations#CustomPropertyNames Custom property names]
-  * [ValidationCustomisations#ValidationResult Validation result]
+## [Customisations](validationcustomisations) ##
+  * [Custom messages](ValidationCustomisations#CustomMessages)
+  * [Custom property names](ValidationCustomisations#CustomPropertyNames)
+  * [Validation result](ValidationCustomisations#ValidationResult)
 
-== [ComplexScenerios Complex scenarios] ==
-  * [ComplexScenerios#NestedValidation Nested validation]
-  * [ComplexScenerios#CollectionValidation Collection validation] (''feature in progress'')
-  * [ComplexScenerios#StoredConditionChains Stored condition chains]
+## [Complex scenarios](ComplexScenerios) ##
+  * [Nested validation](ComplexScenerios#NestedValidation)
+  * [Collection validation](ComplexScenerios#CollectionValidation) (*feature in progress*)
+  * [Stored condition chains](ComplexScenerios#StoredConditionChains)
 
-== [ValidationProxy Validation proxy] ==
-  * [ValidationProxy#WhyUseIt Why should I use it]
-  * [ValidationProxy#UseSample How to use it]
-  * [ValidationProxy#BindingEx Magical WPF integration]
+## [Validation proxy](ValidationProxy) ##
+  * [Why should I use it](ValidationProxy#WhyUseIt)
+  * [How to use it](ValidationProxy#UseSample)
+  * [Magical WPF integration](ValidationProxy#BindingEx)
