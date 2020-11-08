@@ -63,9 +63,9 @@ End Class
 
 ## Magical WPF integration ##
 
-The WPF is a very flexible and rich framework but extensibility of the validation is really painful task. Although you could use some IDataErrorInfo interface or custom validation rules, there are still some blockers and you cannot get what you want. This is where another part of Forvalidate framework can help you - in the `Fortedo.Forvalidate.Wpf` namespace there is the special WPF  Binding extender - it is the `FvBinding` class. You can use it every place where you bind object you want to be validated by Forvalidate.
+The WPF is a very flexible and rich framework but extensibility of the validation is really painful task. Although you could use some `IDataErrorInfo` interface or custom validation rules, there are still some blockers and you cannot get what you want. This is where another part of **Forvalidate** framework can help you - in the `Fortedo.Forvalidate.Wpf` namespace there is a special WPF  Binding extender - it is the `FvBinding` class. You can use it every place where you bind object you want to be validated by **Forvalidate**.
 
- * You can use `FvBinding` just like the standard one - as a markup extension or markup element, it is possible to use it in a code either.
+ * You can use `FvBinding` just like the standard one binding - as a markup extension or markup element, it is possible to use it in a code either.
  * `FvBinding` is strictly connected with the validation proxy - the other is used to determine which validator to use for validating bound objects.
  * If some exception is invoked while bound property is about to be updated, `FvBinding` will propagate it to the validadation proxy so retrieved validation result would be extended to UI exceptions.
  * On the other hand, all the rules defined in the associated validator (and even in the nested ones) are executed after every change of the bound property. The results are transferred to the UI and can be used there (e.g. in `Validation.ErrorTemplate`).
