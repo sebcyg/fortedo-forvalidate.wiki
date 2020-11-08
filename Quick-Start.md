@@ -1,5 +1,3 @@
-# Quick Start #
-
 ## What are we dealing with? ##
 
 First step to get started with **Forvalidate** is to provide some data model classes we want to be validated. Below, there is a vary simple sample of such a class.
