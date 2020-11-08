@@ -43,7 +43,7 @@ End If
 # Getting started #
 
  * [Quick Start](quick-start)
- * [Developer's Guide](dev-guide)
+ * [Developer's Guide](Developer's-Guide)
  * [Technical Documentation](tech-doc)
 
 # Requirements #
