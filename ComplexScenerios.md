@@ -4,7 +4,7 @@
 
 *content in progress*
 
-## Collection validation (*feature in progress*) ##
+## Collection validation ##
 
 *content in progress*
 
