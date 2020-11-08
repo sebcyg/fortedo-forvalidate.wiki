@@ -1,5 +1,3 @@
-# Developer's Guide (r.1) #
-
 ## [Built-in conditions](builtin-conditions) ##
   * [NotNull](builtin-conditions#NotNull)
   * [NotEmpty](builtin-conditions#NotEmpty) 
